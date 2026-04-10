@@ -6,6 +6,6 @@ Using`john`, as hinted in the previous level, but in a VM, to rip the passwd fil
 On the VM:
 
 ```
-local connect(){scp -P 4242 $1@$2:/etc/passwd .} level01 <IP_ADDRESS>
+scp -P 4242 level01@<IP_ADDRESS>:/etc/passwd .
 john/run/john passwd
 ```

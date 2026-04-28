@@ -1,7 +1,8 @@
 Starting by finding all files owned by level00 on the system, we got no results. Trying the same thing for the user `flag00`, we find files named `john` in `/usr/sbin/`.
 
 ```bash
-find / -user flag00 2> /dev/null
+level00@SnowCrash:~$ find / -user flag00 2> /dev/null
+/usr/sbin/john
 ```
 
 The file contains the following content:

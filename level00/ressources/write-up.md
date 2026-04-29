@@ -1,4 +1,5 @@
-Starting by finding all files owned by level00 on the system, we got no results. Trying the same thing for the user `flag00`, we find files named `john` in `/usr/sbin/`.
+Starting by finding all files owned by `level00` on the system, we got no results.
+Trying the same thing for the user `flag00`, we find files named `john` in `/usr/sbin/`.
 
 ```bash
 level00@SnowCrash:~$ find / -user flag00 2> /dev/null

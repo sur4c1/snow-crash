@@ -1,6 +1,6 @@
 Here we have a setuid binary owned by `flag06` and a php file also owned by `flag06`.
 
-level06.php
+level06.php (we all hate php (did you know that php stands for "php hypertext preprocessor"?))
 
 ```php
 #!/usr/bin/php
@@ -13,7 +13,7 @@ $r = x($argv[1], $argv[2]); print $r;
 
 It looks like it opens the file given as the first argument and uses regex to replace some of the content.
 
-- The pattern `[x $?]` is replaced by `y("$?")` where `$?` is a greedy match that captures after the first `[x ` and before the last `]`. The `e` modifier means that the replacement string is evaluated as PHP code after the replacement, so `y("$?")` will be executed as PHP code.
+- The pattern `[x $?]` is replaced by `y("$?")` where `$?` is a greedy match that captures after the first `[x ` and before the last `]`. The `e` modifier (which is deprecated) means that the replacement string is evaluated as PHP code after the replacement, so `y("$?")` will be executed as PHP code.
 - The pattern `[` is replaced by `(` and the pattern `]` is replaced by `)`.
 
 The `y` function replaces all occurrences of `.` with `x` and all occurrences of `@` with ` y`.

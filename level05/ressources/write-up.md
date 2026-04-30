@@ -6,7 +6,7 @@ find / -user flag05 2>/dev/null
 > /rofs/usr/sbin/openarenaserver
 ```
 
-The first file is a shell script.
+The first file is a shell script. (not access to the second one)
 
 ```bash
 for i in /opt/openarenaserver/* ; do

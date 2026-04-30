@@ -8,3 +8,5 @@ On the VM:
 ```
 ./john/run/john passwd
 ```
+
+And boom

